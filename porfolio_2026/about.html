@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>À propos — Williame Perreault</title>
+<meta name="description" content="À propos de Williame Perreault — designer basé à Longueuil, Québec. Disciplines, approche et contact.">
+<meta property="og:title" content="À propos — Williame Perreault">
+<meta property="og:description" content="Designer basé à Longueuil, Québec.">
+<meta name="author" content="Williame Perreault">
+
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,300;0,400;0,700;0,900;1,700;1,900&family=Barlow:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="icon" type="image/png" href="/image/icone/favicon.png">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+
+<nav>
+  <a href="/index.html" class="nav-logo">Williame<span>.</span>Perreault</a>
+  <div class="nav-right">
+    <ul class="nav-links">
+      <li><a href="/index.html" data-i18n="nav.projects">Projets</a></li>
+      <li><a href="/html/about.html" class="active" data-i18n="nav.about">À propos</a></li>
+      <li><a href="/html/about.html#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <button class="lang-btn" id="lang-toggle">EN</button>
+    <button class="theme-btn" id="theme-toggle" aria-label="Basculer le mode sombre">☽</button>
+  </div>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <ul>
+    <li><a href="/index.html" class="mnl">Projets</a></li>
+    <li><a href="/html/about.html" class="mnl">À propos</a></li>
+    <li><a href="/html/about.html#contact" class="mnl">Contact</a></li>
+  </ul>
+  <div class="mobile-menu-sub">Longueuil, Canada — 2025</div>
+</div>
+
+<section class="hero">
+  <div class="hero-label reveal" data-i18n="hero.label">Artiste numérique interactif &amp; Designer UX/UI</div>
+  <h1 class="hero-name reveal rd1">
+    Wil<span>liame</span><br>Per<span>reault</span>
+  </h1>
+  <p class="hero-sub reveal rd2" data-i18n="hero.sub">Basé à Longueuil, Québec — je crée des expériences visuelles entre motion design, direction artistique et game design.</p>
+  <span class="hero-scroll">Défiler ↓</span>
+</section>
+
+<div class="strip">
+  <div class="strip-item reveal">
+    <div class="strip-label" data-i18n="strip.based">Basé à</div>
+    <div class="strip-val">Longueuil, QC</div>
+  </div>
+  <div class="strip-item reveal rd1">
+    <div class="strip-label" data-i18n="strip.available">Disponible</div>
+    <div class="strip-val">2025</div>
+  </div>
+  <div class="strip-item reveal rd2">
+    <div class="strip-label" data-i18n="strip.experience">Expérience</div>
+    <div class="strip-val" data-i18n="strip.years">5 ans</div>
+  </div>
+  <div class="strip-item reveal rd3">
+    <div class="strip-label" data-i18n="strip.lang">Langue</div>
+    <div class="strip-val">FR / EN</div>
+  </div>
+</div>
+
+<section class="disciplines">
+  <div class="disc-header" data-i18n="disc.header">Disciplines</div>
+  <div class="disc-row reveal">
+    <span class="disc-name" data-i18n="disc.1">Direction artistique</span>
+    <span class="disc-tools">Photoshop · Illustrator</span>
+  </div>
+  <div class="disc-row reveal rd1">
+    <span class="disc-name" data-i18n="disc.2">Motion design</span>
+    <span class="disc-tools">After Effects · Cinema 4D</span>
+  </div>
+  <div class="disc-row reveal rd2">
+    <span class="disc-name" data-i18n="disc.3">Game design</span>
+    <span class="disc-tools">Unity · Unreal</span>
+  </div>
+  <div class="disc-row reveal">
+    <span class="disc-name" data-i18n="disc.4">Installation numérique</span>
+    <span class="disc-tools">TouchDesigner</span>
+  </div>
+  <div class="disc-row reveal rd1">
+    <span class="disc-name" data-i18n="disc.5">Branding</span>
+    <span class="disc-tools">Figma · Illustrator</span>
+  </div>
+</section>
+
+<section class="statement">
+  <p class="reveal" data-i18n="statement.p1">Je crois que le design, c’est avant tout une <em>façon de penser</em> — pas juste de faire beau.</p>
+  <p class="reveal rd1" data-i18n="statement.p2">Chaque projet est une chance d’explorer, de surprendre, et de créer quelque chose qui <em>reste</em>.</p>
+</section>
+
+<section class="contact" id="contact">
+  <span class="contact-label reveal" data-i18n="contact.label">Travaillons ensemble</span>
+  <a href="mailto:Willaime_perreault@hotmail.com" class="contact-email reveal rd1">Willaime_perreault@hotmail.com</a>
+</section>
+
+<footer>
+  <span data-i18n="footer.copy">© 2025 Williame Perreault</span>
+  <span data-i18n="footer.loc">Longueuil, Québec</span>
+</footer>
+
+<script>
+(function(){
+
+  /* ── DARK MODE ── */
+  var themeBtn = document.getElementById('theme-toggle');
+  function applyTheme(dark) {
+    document.documentElement.classList.toggle('dark', dark);
+    if (themeBtn) themeBtn.textContent = dark ? '☀' : '☽';
+  }
+  var savedTheme = 'light';
+  try { savedTheme = localStorage.getItem('wp-theme') || 'light'; } catch(e){}
+  applyTheme(savedTheme === 'dark');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function() {
+      var isDark = document.documentElement.classList.contains('dark');
+      try { localStorage.setItem('wp-theme', isDark ? 'light' : 'dark'); } catch(e){}
+      applyTheme(!isDark);
+    });
+  }
+
+  /* ── TRADUCTION FR / EN ── */
+  var dict = { fr: {}, en: {} };
+
+  dict.fr['nav.projects']     = 'Projets';
+  dict.fr['nav.about']        = 'À propos';
+  dict.fr['nav.contact']      = 'Contact';
+  dict.fr['hero.label']       = 'Artiste numérique interactif &amp; Designer UX/UI';
+  dict.fr['hero.sub']         = 'Basé à Longueuil, Québec — je crée des expériences visuelles entre motion design, direction artistique et game design.';
+  dict.fr['strip.based']      = 'Basé à';
+  dict.fr['strip.available']  = 'Disponible';
+  dict.fr['strip.experience'] = 'Expérience';
+  dict.fr['strip.years']      = '5 ans';
+  dict.fr['strip.lang']       = 'Langue';
+  dict.fr['disc.header']      = 'Disciplines';
+  dict.fr['disc.1']           = 'Direction artistique';
+  dict.fr['disc.2']           = 'Motion design';
+  dict.fr['disc.3']           = 'Game design';
+  dict.fr['disc.4']           = 'Installation numérique';
+  dict.fr['disc.5']           = 'Branding';
+  dict.fr['statement.p1']     = 'Je crois que le design, c’est avant tout une <em>façon de penser</em> — pas juste de faire beau.';
+  dict.fr['statement.p2']     = 'Chaque projet est une chance d’explorer, de surprendre, et de créer quelque chose qui <em>reste</em>.';
+  dict.fr['contact.label']    = 'Travaillons ensemble';
+  dict.fr['footer.copy']      = '© 2025 Williame Perreault';
+  dict.fr['footer.loc']       = 'Longueuil, Québec';
+
+  dict.en['nav.projects']     = 'Projects';
+  dict.en['nav.about']        = 'About';
+  dict.en['nav.contact']      = 'Contact';
+  dict.en['hero.label']       = 'Interactive digital artist &amp; UX/UI Designer';
+  dict.en['hero.sub']         = 'Based in Longueuil, Québec — I create visual experiences through motion design, art direction and game design.';
+  dict.en['strip.based']      = 'Based in';
+  dict.en['strip.available']  = 'Available';
+  dict.en['strip.experience'] = 'Experience';
+  dict.en['strip.years']      = '5 years';
+  dict.en['strip.lang']       = 'Language';
+  dict.en['disc.header']      = 'Disciplines';
+  dict.en['disc.1']           = 'Art direction';
+  dict.en['disc.2']           = 'Motion design';
+  dict.en['disc.3']           = 'Game design';
+  dict.en['disc.4']           = 'Digital installation';
+  dict.en['disc.5']           = 'Branding';
+  dict.en['statement.p1']     = 'I believe design is first and foremost a <em>way of thinking</em> — not just making things look good.';
+  dict.en['statement.p2']     = 'Every project is a chance to explore, surprise, and create something that <em>lasts</em>.';
+  dict.en['contact.label']    = 'Let’s work together';
+  dict.en['footer.copy']      = '© 2025 Williame Perreault';
+  dict.en['footer.loc']       = 'Longueuil, Québec';
+
+  var currentLang = 'fr';
+  try { currentLang = localStorage.getItem('wp-lang') || 'fr'; } catch(e){}
+
+  function applyLang(l) {
+    currentLang = l;
+    try { localStorage.setItem('wp-lang', l); } catch(e){}
+    document.documentElement.lang = l;
+    var els = document.querySelectorAll('[data-i18n]');
+    for (var i = 0; i < els.length; i++) {
+      var key = els[i].getAttribute('data-i18n');
+      if (dict[l][key] !== undefined) { els[i].innerHTML = dict[l][key]; }
+    }
+    var btn = document.getElementById('lang-toggle');
+    if (btn) btn.textContent = l === 'fr' ? 'EN' : 'FR';
+  }
+
+  var langBtn = document.getElementById('lang-toggle');
+  if (langBtn) {
+    langBtn.addEventListener('click', function() {
+      applyLang(currentLang === 'fr' ? 'en' : 'fr');
+    });
+  }
+  applyLang(currentLang);
+
+  /* ── CURSEUR PERSONNALISÉ ── */
+  var cursor = document.getElementById('cursor');
+  if (cursor && window.matchMedia('(pointer: fine)').matches) {
+    document.addEventListener('mousemove', function(e) {
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top  = e.clientY + 'px';
+    });
+    document.addEventListener('mouseover', function(e) {
+      cursor.classList.toggle('big', !!e.target.closest('a, button'));
+    });
+  }
+
+  /* ── MENU MOBILE ── */
+  var toggle = document.getElementById('nav-toggle');
+  var mm = document.getElementById('mobile-menu');
+  if (toggle && mm) {
+    toggle.addEventListener('click', function() {
+      toggle.classList.toggle('open');
+      mm.classList.toggle('open');
+      document.body.style.overflow = mm.classList.contains('open') ? 'hidden' : '';
+    });
+    var mnls = document.querySelectorAll('.mnl');
+    for (var i = 0; i < mnls.length; i++) {
+      mnls[i].addEventListener('click', function() {
+        toggle.classList.remove('open');
+        mm.classList.remove('open');
+        document.body.style.overflow = '';
+      });
+    }
+  }
+
+  /* ── ANIMATIONS AU SCROLL ── */
+  var obs = new IntersectionObserver(function(entries) {
+    entries.forEach(function(e) {
+      if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+  var reveals = document.querySelectorAll('.reveal');
+  for (var i = 0; i < reveals.length; i++) { obs.observe(reveals[i]); }
+
+})();
+</script>
+
+</body>
+</html>

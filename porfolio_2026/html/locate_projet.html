@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LOCATE — Williame Perreault</title>
+<meta name="description" content="LOCATE — projet immersif réalisé avec Unreal Engine pour une projection à 360° dans un dôme, dans un univers post-apocalyptique gothique et technologique.">
+<meta property="og:title" content="LOCATE — Williame Perreault">
+<meta name="author" content="Williame Perreault">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,300;0,400;0,700;0,900;1,700;1,900&family=Barlow:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="icon" type="image/png" href="/image/icone/favicon.png">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+
+<nav>
+  <a href="/index.html" class="nav-logo">Williame<span>.</span>Perreault</a>
+  <div class="nav-right nav-right--wide">
+    <ul class="nav-links">
+      <li><a href="/index.html" data-i18n="nav.projects">Projets</a></li>
+      <li><a href="/about.html" data-i18n="nav.about">À propos</a></li>
+      <li><a href="/about.html#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <button class="lang-btn" id="lang-toggle">EN</button>
+    <button class="theme-btn" id="theme-toggle" aria-label="Basculer le mode sombre">☽</button>
+  </div>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <ul>
+    <li><a href="/index.html" class="mnl">Projets</a></li>
+    <li><a href="/html/about.html" class="mnl">À propos</a></li>
+    <li><a href="/html/about.html#contact" class="mnl">Contact</a></li>
+  </ul>
+  <div class="mobile-menu-sub">Longueuil, Canada — 2026</div>
+</div>
+
+<section class="proj-hero">
+  <div class="proj-hero-bg">
+    <img src="/image/projet_3/Lookat/image/Crying_angle.png" alt="LOCATE — ange en pleurs dans le monde post-apocalyptique" style="width:100%;height:100%;object-fit:cover;display:block">
+  </div>
+  <div class="proj-hero-overlay"></div>
+  <div class="proj-hero-content">
+    <div class="proj-hero-num">03 — EXPÉRIENCE IMMERSIVE</div>
+    <div class="proj-hero-cat">Art numérique · Projection immersive 360°</div>
+    <h1 class="proj-hero-title">LOCATE<br><em>Monde post-apocalyptique</em></h1>
+    <div class="proj-hero-meta">
+      <div class="proj-meta-item">
+        <div class="proj-meta-label" data-i18n="meta.context">Contexte</div>
+        <div class="proj-meta-val">Projet universitaire — cours d’immersion à l’UQAM</div>
+      </div>
+      <div class="proj-meta-item">
+        <div class="proj-meta-label" data-i18n="meta.role">Rôle</div>
+        <div class="proj-meta-val">Développement, level design et conception de l’environnement</div>
+      </div>
+      <div class="proj-meta-item">
+        <div class="proj-meta-label" data-i18n="meta.team">Équipe</div>
+        <div class="proj-meta-val">Projet d’équipe</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="proj-breadcrumb reveal">
+  <a href="index.html" data-i18n="breadcrumb.portfolio">Portfolio</a>
+  <span class="sep">/</span>
+  <span class="current">LOCATE</span>
+</div>
+
+<div class="proj-tags-row reveal">
+  <span class="proj-tag">Unreal Engine</span>
+  <span class="proj-tag">Projection 360°</span>
+  <span class="proj-tag">Level design</span>
+  <span class="proj-tag">Blueprints</span>
+</div>
+
+<div class="proj-intro">
+  <div class="proj-intro-left reveal">
+    <div class="proj-intro-section-label" data-i18n="intro.label">Projet</div>
+    <h2>LOCATE<br><em>Monde post-apocalyptique</em></h2>
+    <div class="meta-block">
+      <div class="proj-meta-row">
+        <span class="pmr-label" data-i18n="meta.context">Contexte</span>
+        <span class="pmr-val">Projet universitaire — cours d’immersion à l’UQAM</span>
+      </div>
+      <div class="proj-meta-row">
+        <span class="pmr-label" data-i18n="meta.team">Équipe</span>
+        <span class="pmr-val">Projet d’équipe</span>
+      </div>
+    </div>
+  </div>
+  <div class="proj-intro-right reveal rd1">
+    <div class="proj-text-block">
+      <div class="proj-text-label" data-i18n="p.label1">Contexte du projet</div>
+      <p data-i18n="p.text1">LOCATE est un projet d’expérience immersive réalisé dans le cadre d’un cours d’immersion à l’UQAM. Il a été conçu pour une projection à 360° dans un dôme, afin de plonger le public dans un univers fictif.</p>
+    </div>
+    <div class="proj-text-block">
+      <div class="proj-text-label" data-i18n="p.label2">Concept &amp; approche</div>
+      <p data-i18n="p.text2">Le projet présente un monde post-apocalyptique dans lequel des intelligences artificielles ont pris le contrôle de la civilisation. L’univers combine une esthétique gothique, médiévale, technologique et angélique. Le décor et la composition de l’espace sont pensés pour envelopper le public dans la projection immersive.</p>
+    </div>
+    <div class="proj-text-block">
+      <div class="proj-text-label" data-i18n="p.label3">Résultat &amp; apprentissages</div>
+      <p data-i18n="p.text3">J’ai travaillé comme développeur sur la conception de l’environnement et le level design, ainsi que sur la programmation avec les Blueprints d’Unreal Engine. J’ai également participé à l’animation des ailes et collaboré avec un coéquipier sur les effets visuels en temps réel. La musique a été réalisée par Jacob Bernier. Le projet a été présenté en performance live : l’environnement était rendu en temps réel dans Unreal Engine pendant la projection. Cette contrainte a limité le niveau de qualité visuelle qu’il était possible d’atteindre, puisque chaque effet devait rester assez léger pour tourner en direct sans ralentissement.</p>
+    </div>
+  </div>
+</div>
+
+<div class="proj-deliverables">
+  <div class="proj-del-block reveal">
+    <h3 class="proj-del-title" data-i18n="tools.title">Outils<br>utilisés</h3>
+    <ul class="proj-del-list">
+      <li>Unreal Engine</li>
+      <li>Blueprints</li>
+      <li>Outils d’effets visuels en temps réel</li>
+    </ul>
+  </div>
+</div>
+
+<div class="proj-img-full reveal">
+  <div class="proj-video">
+    <iframe src="https://www.youtube.com/embed/C6Eg9Zz6kPg"
+            title="Vidéo — LOCATE"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="proj-img-caption" data-i18n="video.caption">Démonstration — LOCATE</div>
+</div>
+
+<div class="proj-img-full reveal">
+  <img src="/image/projet_3/Lookat/image/pyramide.png" alt="LOCATE — temple pyramidal entouré d’anges et de halos" style="width:100%;height:auto;display:block">
+  <div class="proj-img-caption" data-i18n="img.main.caption">Vue d’ensemble de l’environnement immersif</div>
+</div>
+
+<div class="proj-gallery">
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_3/Lookat/image/angel.png" alt="LOCATE — Sentinelles IA et architecture gothique" loading="lazy" style="width:100%;height:auto;display:block">
+    <div class="proj-img-caption">Sentinelles IA et architecture gothique</div>
+  </div>
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_3/Lookat/image/Crying_angle_v2.png" alt="LOCATE — Ange en pleurs et éléments technologiques" loading="lazy" style="width:100%;height:auto;display:block">
+    <div class="proj-img-caption">Ange en pleurs et éléments technologiques</div>
+  </div>
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_3/Lookat/image/GOD_AI.jpg" alt="LOCATE — Le dieu IA — effets visuels en temps réel et animation des ailes" loading="lazy" style="width:100%;height:auto;display:block">
+    <div class="proj-img-caption">Le dieu IA — effets visuels en temps réel et animation des ailes</div>
+  </div>
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_3/Lookat/image/AI_god_v1.png" alt="LOCATE — Le dieu IA — première version de l’éclairage" loading="lazy" style="width:100%;height:auto;display:block">
+    <div class="proj-img-caption">Le dieu IA — première version de l’éclairage</div>
+  </div>
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_3/Lookat/image/station.png" alt="LOCATE — Modélisation d’une sentinelle IA" loading="lazy" style="width:100%;height:auto;display:block">
+    <div class="proj-img-caption">Modélisation d’une sentinelle IA</div>
+  </div>
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_3/Lookat/image/pyramidepng.png" alt="LOCATE — Blockout du temple pyramidal" loading="lazy" style="width:100%;height:auto;display:block">
+    <div class="proj-img-caption">Blockout du temple pyramidal</div>
+  </div>
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_3/Lookat/image/moodboard_decor.png" alt="LOCATE — Moodboard — world building" loading="lazy" style="width:100%;height:auto;display:block">
+    <div class="proj-img-caption">Moodboard — world building</div>
+  </div>
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_3/Lookat/image/moodboard_angel.png" alt="LOCATE — Moodboard — anges et technologie" loading="lazy" style="width:100%;height:auto;display:block">
+    <div class="proj-img-caption">Moodboard — anges et technologie</div>
+  </div>
+</div>
+
+<div class="proj-credits">
+  <div class="proj-credits-left reveal">
+    <h3 data-i18n="credits.title">Crédits</h3>
+  </div>
+  <div class="proj-credits-right reveal rd1">
+    <div class="proj-credit-row">
+      <span class="pcr-role">Développement, level design et environnement</span>
+      <span class="pcr-name">Williame Perreault</span>
+    </div>
+    <div class="proj-credit-row">
+      <span class="pcr-role">Musique</span>
+      <span class="pcr-name">Jacob Bernier</span>
+    </div>
+  </div>
+</div>
+
+<a href="index.html" class="proj-next reveal">
+  <div>
+    <div class="proj-next-label" data-i18n="proj.backlabel">Retour aux projets</div>
+    <div class="proj-next-title" data-i18n="proj.backtitle">Tous les <em>Projets</em></div>
+  </div>
+  <div class="proj-next-arrow">→</div>
+</a>
+
+<footer>
+  <span data-i18n="footer.copy">© 2026 Williame Perreault — Tous droits réservés</span>
+  <span data-i18n="footer.loc">Longueuil, Québec</span>
+</footer>
+
+<script>
+(function(){
+
+  /* ── DARK MODE ── */
+  var themeBtn = document.getElementById('theme-toggle');
+  function applyTheme(dark) {
+    document.documentElement.classList.toggle('dark', dark);
+    if (themeBtn) themeBtn.textContent = dark ? '☀' : '☽';
+  }
+  var savedTheme = 'light';
+  try { savedTheme = localStorage.getItem('wp-theme') || 'light'; } catch(e){}
+  applyTheme(savedTheme === 'dark');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function() {
+      var isDark = document.documentElement.classList.contains('dark');
+      try { localStorage.setItem('wp-theme', isDark ? 'light' : 'dark'); } catch(e){}
+      applyTheme(!isDark);
+    });
+  }
+
+  /* ── TRADUCTION FR / EN ── */
+  var dict = { fr: {}, en: {} };
+
+  dict.fr['nav.projects']         = 'Projets';
+  dict.fr['nav.about']            = 'À propos';
+  dict.fr['nav.contact']          = 'Contact';
+  dict.fr['breadcrumb.portfolio'] = 'Portfolio';
+  dict.fr['meta.context']         = 'Contexte';
+  dict.fr['meta.role']            = 'Rôle';
+  dict.fr['meta.team']            = 'Équipe';
+  dict.fr['intro.label']          = 'Projet';
+  dict.fr['tools.title']          = 'Outils<br>utilisés';
+  dict.fr['credits.title']        = 'Crédits';
+  dict.fr['p.label1']             = 'Contexte du projet';
+  dict.fr['p.text1']              = 'LOCATE est un projet d’expérience immersive réalisé dans le cadre d’un cours d’immersion à l’UQAM. Il a été conçu pour une projection à 360° dans un dôme, afin de plonger le public dans un univers fictif.';
+  dict.fr['p.label2']             = 'Concept &amp; approche';
+  dict.fr['p.text2']              = 'Le projet présente un monde post-apocalyptique dans lequel des intelligences artificielles ont pris le contrôle de la civilisation. L’univers combine une esthétique gothique, médiévale, technologique et angélique. Le décor et la composition de l’espace sont pensés pour envelopper le public dans la projection immersive.';
+  dict.fr['p.label3']             = 'Résultat &amp; apprentissages';
+  dict.fr['p.text3']              = 'J’ai travaillé comme développeur sur la conception de l’environnement et le level design, ainsi que sur la programmation avec les Blueprints d’Unreal Engine. J’ai également participé à l’animation des ailes et collaboré avec un coéquipier sur les effets visuels en temps réel. La musique a été réalisée par Jacob Bernier. Le projet a été présenté en performance live : l’environnement était rendu en temps réel dans Unreal Engine pendant la projection. Cette contrainte a limité le niveau de qualité visuelle qu’il était possible d’atteindre, puisque chaque effet devait rester assez léger pour tourner en direct sans ralentissement.';
+  dict.fr['video.caption']        = 'Projection à 360° dans le dôme — LOCATE';
+  dict.fr['img.main.caption']     = 'Vue d’ensemble de l’environnement immersif';
+  dict.fr['proj.backlabel']       = 'Retour aux projets';
+  dict.fr['proj.backtitle']       = 'Tous les <em>Projets</em>';
+  dict.fr['footer.copy']          = '© 2026 Williame Perreault — Tous droits réservés';
+  dict.fr['footer.loc']           = 'Longueuil, Québec';
+
+  dict.en['nav.projects']         = 'Projects';
+  dict.en['nav.about']            = 'About';
+  dict.en['nav.contact']          = 'Contact';
+  dict.en['breadcrumb.portfolio'] = 'Portfolio';
+  dict.en['meta.context']         = 'Context';
+  dict.en['meta.role']            = 'Role';
+  dict.en['meta.team']            = 'Team';
+  dict.en['intro.label']          = 'Project';
+  dict.en['tools.title']          = 'Tools<br>used';
+  dict.en['credits.title']        = 'Credits';
+  dict.en['p.label1']             = 'Project context';
+  dict.en['p.text1']              = 'LOCATE is an immersive experience project created for an immersion course at UQAM. Designed for 360-degree dome projection, it aims to surround the audience with a fictional world.';
+  dict.en['p.label2']             = 'Concept &amp; approach';
+  dict.en['p.text2']              = 'The project depicts a post-apocalyptic world where artificial intelligences have taken control of civilization. Its visual language combines gothic, medieval, technological, and angelic elements. The environment and spatial composition are designed to envelop the audience in the immersive projection.';
+  dict.en['p.label3']             = 'Results &amp; learnings';
+  dict.en['p.text3']              = 'My role focused on development: I designed the environment, worked on level design, and programmed elements using Unreal Engine Blueprints. I also worked on wing animation and collaborated with a teammate on real-time visual effects. The music was composed by Jacob Bernier. The project was presented as a live performance, with the environment rendered in real time in Unreal Engine during the projection. This constraint limited the level of visual quality we could achieve, since every effect had to stay light enough to run live without slowing down.';
+  dict.en['video.caption']        = '360-degree dome projection — LOCATE';
+  dict.en['img.main.caption']     = 'Overview of the immersive environment';
+  dict.en['proj.backlabel']       = 'Back to projects';
+  dict.en['proj.backtitle']       = 'All <em>Projects</em>';
+  dict.en['footer.copy']          = '© 2026 Williame Perreault — All rights reserved';
+  dict.en['footer.loc']           = 'Longueuil, Québec';
+
+  var currentLang = 'fr';
+  try { currentLang = localStorage.getItem('wp-lang') || 'fr'; } catch(e){}
+
+  function applyLang(l) {
+    currentLang = l;
+    try { localStorage.setItem('wp-lang', l); } catch(e){}
+    document.documentElement.lang = l;
+    var els = document.querySelectorAll('[data-i18n]');
+    for (var i = 0; i < els.length; i++) {
+      var key = els[i].getAttribute('data-i18n');
+      if (dict[l][key] !== undefined) { els[i].innerHTML = dict[l][key]; }
+    }
+    var btn = document.getElementById('lang-toggle');
+    if (btn) btn.textContent = l === 'fr' ? 'EN' : 'FR';
+  }
+
+  var langBtn = document.getElementById('lang-toggle');
+  if (langBtn) {
+    langBtn.addEventListener('click', function() {
+      applyLang(currentLang === 'fr' ? 'en' : 'fr');
+    });
+  }
+  applyLang(currentLang);
+
+  /* ── CURSEUR ── */
+  var cursor = document.getElementById('cursor');
+  if (cursor && window.matchMedia('(pointer: fine)').matches) {
+    document.addEventListener('mousemove', function(e) {
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top  = e.clientY + 'px';
+    });
+    document.addEventListener('mouseover', function(e) {
+      cursor.classList.toggle('big', !!e.target.closest('a, button, .proj-next'));
+    });
+  }
+
+  /* ── MENU MOBILE ── */
+  var toggle = document.getElementById('nav-toggle');
+  var mm = document.getElementById('mobile-menu');
+  if (toggle && mm) {
+    toggle.addEventListener('click', function() {
+      toggle.classList.toggle('open');
+      mm.classList.toggle('open');
+      document.body.style.overflow = mm.classList.contains('open') ? 'hidden' : '';
+    });
+    var mnls = document.querySelectorAll('.mnl');
+    for (var i = 0; i < mnls.length; i++) {
+      mnls[i].addEventListener('click', function() {
+        toggle.classList.remove('open');
+        mm.classList.remove('open');
+        document.body.style.overflow = '';
+      });
+    }
+  }
+
+  /* ── SCROLL REVEAL ── */
+  function checkReveal() {
+    var els = document.querySelectorAll('.reveal:not(.visible)');
+    for (var i = 0; i < els.length; i++) {
+      var rect = els[i].getBoundingClientRect();
+      if (rect.top < window.innerHeight - 60) els[i].classList.add('visible');
+    }
+  }
+  window.addEventListener('scroll', checkReveal, { passive: true });
+  document.addEventListener('scroll', checkReveal, { passive: true });
+  checkReveal();
+  setTimeout(checkReveal, 300);
+
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DJ Set — Williame Perreault</title>
+<meta name="description" content="DJ Set — performance audiovisuelle réalisée avec TouchDesigner et Blender, explorant l'esthétique d'un générique d'anime en temps réel. Williame Perreault, Longueuil, Québec.">
+<meta property="og:title" content="DJ Set — Williame Perreault">
+<meta name="author" content="Williame Perreault">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,300;0,400;0,700;0,900;1,700;1,900&family=Barlow:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="icon" type="image/png" href="/image/icone/favicon.png">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+
+<nav>
+  <a href="/index.html" class="nav-logo">Williame<span>.</span>Perreault</a>
+  <div class="nav-right nav-right--wide">
+    <ul class="nav-links">
+      <li><a href="/index.html" data-i18n="nav.projects">Projets</a></li>
+      <li><a href="/about.html" data-i18n="nav.about">À propos</a></li>
+      <li><a href="/about.html#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <button class="lang-btn" id="lang-toggle">EN</button>
+    <button class="theme-btn" id="theme-toggle" aria-label="Basculer le mode sombre">☽</button>
+  </div>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <ul>
+    <li><a href="/index.html" class="mnl">Projets</a></li>
+    <li><a href="/html/about.html" class="mnl">À propos</a></li>
+    <li><a href="/html/about.html#contact" class="mnl">Contact</a></li>
+  </ul>
+  <div class="mobile-menu-sub">Longueuil, Canada — 2026</div>
+</div>
+
+<section class="proj-hero">
+  <div class="proj-hero-bg">
+    <img src="/image/projet_5/dj_set/image/hand_of_god.png" alt="DJ Set — deux mains autour d’un cœur lumineux" style="width:100%;height:100%;object-fit:cover;display:block">
+  </div>
+  <div class="proj-hero-overlay"></div>
+  <div class="proj-hero-content">
+    <div class="proj-hero-num">05 — 2025</div>
+    <div class="proj-hero-cat">Performance · Visuels en temps réel</div>
+    <h1 class="proj-hero-title">DJ <em>Set</em></h1>
+    <div class="proj-hero-meta">
+      <div class="proj-meta-item">
+        <div class="proj-meta-label" data-i18n="meta.context">Contexte</div>
+        <div class="proj-meta-val">Projet universitaire</div>
+      </div>
+      <div class="proj-meta-item">
+        <div class="proj-meta-label" data-i18n="meta.role">Rôle</div>
+        <div class="proj-meta-val">Conception visuelle · Mixage · Performance</div>
+      </div>
+      <div class="proj-meta-item">
+        <div class="proj-meta-label" data-i18n="meta.duration">Durée</div>
+        <div class="proj-meta-val">3 semaines de production · 5 min de performance</div>
+      </div>
+      <div class="proj-meta-item">
+        <div class="proj-meta-label" data-i18n="meta.team">Équipe</div>
+        <div class="proj-meta-val">Projet individuel</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="proj-breadcrumb reveal">
+  <a href="index.html" data-i18n="breadcrumb.portfolio">Portfolio</a>
+  <span class="sep">/</span>
+  <span class="current">DJ Set</span>
+</div>
+
+<div class="proj-tags-row reveal">
+  <span class="proj-tag">TouchDesigner</span>
+  <span class="proj-tag">Visuels temps réel</span>
+  <span class="proj-tag">Performance</span>
+  <span class="proj-tag">Techno · House</span>
+  <span class="proj-tag">Blender</span>
+</div>
+
+<div class="proj-intro">
+  <div class="proj-intro-left reveal">
+    <div class="proj-intro-section-label" data-i18n="intro.label">Projet</div>
+    <h2>DJ <em>Set</em></h2>
+    <div class="meta-block">
+      <div class="proj-meta-row">
+        <span class="pmr-label" data-i18n="meta.context">Contexte</span>
+        <span class="pmr-val">Projet universitaire</span>
+      </div>
+      <div class="proj-meta-row">
+        <span class="pmr-label" data-i18n="meta.team">Équipe</span>
+        <span class="pmr-val">Projet individuel</span>
+      </div>
+      <div class="proj-meta-row">
+        <span class="pmr-label" data-i18n="meta.duration">Durée</span>
+        <span class="pmr-val">3 semaines · 5 min de performance</span>
+      </div>
+      <div class="proj-meta-row">
+        <span class="pmr-label" data-i18n="meta.year">Année</span>
+        <span class="pmr-val">2025</span>
+      </div>
+    </div>
+  </div>
+  <div class="proj-intro-right reveal rd1">
+    <div class="proj-text-block">
+      <div class="proj-text-label" data-i18n="p.label1">Contexte du projet</div>
+      <p data-i18n="p.text1">Dans le cadre d'un projet universitaire, j'ai voulu m'initier à TouchDesigner en créant des visuels 3D en temps réel pour accompagner un DJ set. C'était ma première expérience sérieuse avec ce logiciel, et l'objectif était de combiner musique live et images générées à la volée.</p>
+    </div>
+    <div class="proj-text-block">
+      <div class="proj-text-label" data-i18n="p.label2">Concept &amp; approche</div>
+      <p data-i18n="p.text2">L'idée centrale était de donner à un set de musique techno et house l'ambiance d'un générique d'anime — quelque chose de psychédélique, coloré, qui bouge avec la musique. J'ai mixé <em>Tightrope</em> de Paper Idol en live avec un clavier MIDI Akai, pendant que les visuels TouchDesigner réagissaient en temps réel. Les animations ont été créées à partir de la banque d'animations Adobe, intégrées et retravaillées dans TouchDesigner et Blender.</p>
+    </div>
+    <div class="proj-text-block">
+      <div class="proj-text-label" data-i18n="p.label3">Apprentissages</div>
+      <p data-i18n="p.text3">Ce projet m'a appris à coordonner son et image en temps réel — un exercice qui touche autant au rythme qu'à la technique. J'ai géré l'ensemble du projet seul : sélection musicale, mixage, conception visuelle, modélisation 3D légère dans Blender, et enregistrement de la performance. Une bonne introduction aux possibilités de TouchDesigner pour la création audiovisuelle live.</p>
+    </div>
+  </div>
+</div>
+
+<div class="proj-deliverables">
+  <div class="proj-del-block reveal">
+    <h3 class="proj-del-title" data-i18n="tools.title">Outils<br>utilisés</h3>
+    <ul class="proj-del-list">
+      <li>TouchDesigner</li>
+      <li>Blender</li>
+      <li>Adobe Animate</li>
+      <li>Clavier MIDI Akai</li>
+    </ul>
+  </div>
+</div>
+
+<div class="proj-img-full proj-video-block reveal">
+  <div class="proj-video">
+    <iframe src="https://www.youtube.com/embed/BJDv55T9kvE"
+            title="Vidéo — DJ Set"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="proj-img-caption" data-i18n="video.caption">Performance — DJ Set</div>
+</div>
+
+
+<div class="proj-img-full reveal">
+  <img src="/image/projet_5/dj_set/image/running_man.png" alt="DJ Set — Silhouettes en mouvement — couleurs thermiques" style="width:100%;height:auto;display:block">
+  <div class="proj-img-caption">Silhouettes en mouvement — couleurs thermiques</div>
+</div>
+
+<div class="proj-gallery">
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_5/dj_set/image/falling_couple.png" alt="DJ Set — Corps et cœur — composition en temps réel" loading="lazy" style="width:100%;height:auto;display:block">
+    <div class="proj-img-caption">Corps et cœur — composition en temps réel</div>
+  </div>
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_5/dj_set/image/heart.png" alt="DJ Set — Cœur 3D — rendu psychédélique" loading="lazy" style="width:100%;height:auto;display:block">
+    <div class="proj-img-caption">Cœur 3D — rendu psychédélique</div>
+  </div>
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_5/dj_set/image/running_lady.png" alt="DJ Set — Silhouettes fluides — déformation en temps réel" loading="lazy" style="width:100%;height:auto;display:block">
+    <div class="proj-img-caption">Silhouettes fluides — déformation en temps réel</div>
+  </div>
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_5/dj_set/image/cycle_man.png" alt="DJ Set — Corps en boucle — effet de distorsion" loading="lazy" style="width:100%;height:auto;display:block">
+    <div class="proj-img-caption">Corps en boucle — effet de distorsion</div>
+  </div>
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_5/dj_set/image/pryaing_man.png" alt="DJ Set — Figure en flammes — palette rouge et jaune" loading="lazy" style="width:100%;height:auto;display:block">
+    <div class="proj-img-caption">Figure en flammes — palette rouge et jaune</div>
+  </div>
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_5/dj_set/image/falling_man.png" alt="DJ Set — Chute dans les étoiles" loading="lazy" style="width:100%;height:auto;display:block">
+    <div class="proj-img-caption">Chute dans les étoiles</div>
+  </div>
+</div>
+
+<div class="proj-credits">
+  <div class="proj-credits-left reveal">
+    <h3 data-i18n="credits.title">Crédits</h3>
+  </div>
+  <div class="proj-credits-right reveal rd1">
+    <div class="proj-credit-row">
+      <span class="pcr-role">Conception visuelle · Mixage · Performance</span>
+      <span class="pcr-name">Williame Perreault</span>
+    </div>
+    <div class="proj-credit-row">
+      <span class="pcr-role">Sélection musicale · Narration musicale</span>
+      <span class="pcr-name">Williame Perreault</span>
+    </div>
+    <div class="proj-credit-row">
+      <span class="pcr-role">Musique</span>
+      <span class="pcr-name">Tightrope — Paper Idol</span>
+    </div>
+  </div>
+</div>
+
+<a href="index.html" class="proj-next reveal">
+  <div>
+    <div class="proj-next-label" data-i18n="proj.backlabel">Retour aux projets</div>
+    <div class="proj-next-title" data-i18n="proj.backtitle">Tous les <em>Projets</em></div>
+  </div>
+  <div class="proj-next-arrow">→</div>
+</a>
+
+<footer>
+  <span data-i18n="footer.copy">© 2026 Williame Perreault — Tous droits réservés</span>
+  <span data-i18n="footer.loc">Longueuil, Québec</span>
+</footer>
+
+<script>
+(function(){
+
+  /* ── DARK MODE ── */
+  var themeBtn = document.getElementById('theme-toggle');
+  function applyTheme(dark) {
+    document.documentElement.classList.toggle('dark', dark);
+    if (themeBtn) themeBtn.textContent = dark ? '☀' : '☽';
+  }
+  var savedTheme = 'light';
+  try { savedTheme = localStorage.getItem('wp-theme') || 'light'; } catch(e){}
+  applyTheme(savedTheme === 'dark');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function() {
+      var isDark = document.documentElement.classList.contains('dark');
+      try { localStorage.setItem('wp-theme', isDark ? 'light' : 'dark'); } catch(e){}
+      applyTheme(!isDark);
+    });
+  }
+
+  /* ── TRADUCTION FR / EN ── */
+  var dict = { fr: {}, en: {} };
+
+  dict.fr['nav.projects']         = 'Projets';
+  dict.fr['nav.about']            = 'À propos';
+  dict.fr['nav.contact']          = 'Contact';
+  dict.fr['breadcrumb.portfolio'] = 'Portfolio';
+  dict.fr['meta.context']         = 'Contexte';
+  dict.fr['meta.role']            = 'Rôle';
+  dict.fr['meta.duration']        = 'Durée';
+  dict.fr['meta.duration.val']    = '3 semaines · 5 min de performance';
+  dict.fr['meta.team']            = 'Équipe';
+  dict.fr['meta.year']            = 'Année';
+  dict.fr['intro.label']          = 'Projet';
+  dict.fr['tools.title']          = 'Outils<br>utilisés';
+  dict.fr['credits.title']        = 'Crédits';
+  dict.fr['p.label1']             = 'Contexte du projet';
+  dict.fr['p.text1']              = 'Dans le cadre d’un projet universitaire, j’ai voulu m’initier à TouchDesigner en créant des visuels 3D en temps réel pour accompagner un DJ set. C’était ma première expérience sérieuse avec ce logiciel, et l’objectif était de combiner musique live et images générées à la volée.';
+  dict.fr['p.label2']             = 'Concept &amp; approche';
+  dict.fr['p.text2']              = 'L’idée centrale était de donner à un set de musique techno et house l’ambiance d’un générique d’anime — quelque chose de psychédélique, coloré, qui bouge avec la musique. J’ai mixé <em>Tightrope</em> de Paper Idol en live avec un clavier MIDI Akai, pendant que les visuels TouchDesigner réagissaient en temps réel. Les animations ont été créées à partir de la banque d’animations Adobe, intégrées et retravaillées dans TouchDesigner et Blender.';
+  dict.fr['p.label3']             = 'Apprentissages';
+  dict.fr['p.text3']              = 'Ce projet m’a appris à coordonner son et image en temps réel — un exercice qui touche autant au rythme qu’à la technique. J’ai géré l’ensemble du projet seul : sélection musicale, mixage, conception visuelle, modélisation 3D légère dans Blender, et enregistrement de la performance. Une bonne introduction aux possibilités de TouchDesigner pour la création audiovisuelle live.';
+  dict.fr['video.caption']        = 'Performance — DJ Set';
+  dict.fr['proj.backlabel']       = 'Retour aux projets';
+  dict.fr['proj.backtitle']       = 'Tous les <em>Projets</em>';
+  dict.fr['footer.copy']          = '© 2026 Williame Perreault — Tous droits réservés';
+  dict.fr['footer.loc']           = 'Longueuil, Québec';
+
+  dict.en['nav.projects']         = 'Projects';
+  dict.en['nav.about']            = 'About';
+  dict.en['nav.contact']          = 'Contact';
+  dict.en['breadcrumb.portfolio'] = 'Portfolio';
+  dict.en['meta.context']         = 'Context';
+  dict.en['meta.role']            = 'Role';
+  dict.en['meta.duration']        = 'Duration';
+  dict.en['meta.duration.val']    = '3 weeks · 5 min performance';
+  dict.en['meta.team']            = 'Team';
+  dict.en['meta.year']            = 'Year';
+  dict.en['intro.label']          = 'Project';
+  dict.en['tools.title']          = 'Tools<br>used';
+  dict.en['credits.title']        = 'Credits';
+  dict.en['p.label1']             = 'Project context';
+  dict.en['p.text1']              = 'For this university project, I wanted to learn TouchDesigner by creating real-time 3D visuals to accompany a DJ set. It was my first serious experience with the software, and the goal was to combine live music with visuals generated on the fly.';
+  dict.en['p.label2']             = 'Concept &amp; approach';
+  dict.en['p.text2']              = 'The core idea was to give a techno and house set the feel of an anime opening — something psychedelic, colourful, and moving with the music. I mixed <em>Tightrope</em> by Paper Idol live with an Akai MIDI keyboard while TouchDesigner visuals reacted in real time. The animations were built from the Adobe animation library, then integrated and reworked in TouchDesigner and Blender.';
+  dict.en['p.label3']             = 'Learnings';
+  dict.en['p.text3']              = 'This project taught me how to coordinate sound and image in real time — a challenge that is as much about rhythm as it is about technique. I handled everything on my own: music selection, mixing, visual design, light 3D modelling in Blender, and recording the performance. A solid introduction to what TouchDesigner can do for live audiovisual work.';
+  dict.en['video.caption']        = 'Performance — DJ Set';
+  dict.en['proj.backlabel']       = 'Back to projects';
+  dict.en['proj.backtitle']       = 'All <em>Projects</em>';
+  dict.en['footer.copy']          = '© 2026 Williame Perreault — All rights reserved';
+  dict.en['footer.loc']           = 'Longueuil, Québec';
+
+  var currentLang = 'fr';
+  try { currentLang = localStorage.getItem('wp-lang') || 'fr'; } catch(e){}
+
+  function applyLang(l) {
+    currentLang = l;
+    try { localStorage.setItem('wp-lang', l); } catch(e){}
+    document.documentElement.lang = l;
+    var els = document.querySelectorAll('[data-i18n]');
+    for (var i = 0; i < els.length; i++) {
+      var key = els[i].getAttribute('data-i18n');
+      if (dict[l][key] !== undefined) { els[i].innerHTML = dict[l][key]; }
+    }
+    var btn = document.getElementById('lang-toggle');
+    if (btn) btn.textContent = l === 'fr' ? 'EN' : 'FR';
+  }
+
+  var langBtn = document.getElementById('lang-toggle');
+  if (langBtn) {
+    langBtn.addEventListener('click', function() {
+      applyLang(currentLang === 'fr' ? 'en' : 'fr');
+    });
+  }
+  applyLang(currentLang);
+
+  /* ── CURSEUR ── */
+  var cursor = document.getElementById('cursor');
+  if (cursor && window.matchMedia('(pointer: fine)').matches) {
+    document.addEventListener('mousemove', function(e) {
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top  = e.clientY + 'px';
+    });
+    document.addEventListener('mouseover', function(e) {
+      cursor.classList.toggle('big', !!e.target.closest('a, button, .proj-next'));
+    });
+  }
+
+  /* ── MENU MOBILE ── */
+  var toggle = document.getElementById('nav-toggle');
+  var mm = document.getElementById('mobile-menu');
+  if (toggle && mm) {
+    toggle.addEventListener('click', function() {
+      toggle.classList.toggle('open');
+      mm.classList.toggle('open');
+      document.body.style.overflow = mm.classList.contains('open') ? 'hidden' : '';
+    });
+    var mnls = document.querySelectorAll('.mnl');
+    for (var i = 0; i < mnls.length; i++) {
+      mnls[i].addEventListener('click', function() {
+        toggle.classList.remove('open');
+        mm.classList.remove('open');
+        document.body.style.overflow = '';
+      });
+    }
+  }
+
+  /* ── SCROLL REVEAL ── */
+  function checkReveal() {
+    var els = document.querySelectorAll('.reveal:not(.visible)');
+    for (var i = 0; i < els.length; i++) {
+      var rect = els[i].getBoundingClientRect();
+      if (rect.top < window.innerHeight - 60) els[i].classList.add('visible');
+    }
+  }
+  window.addEventListener('scroll', checkReveal, { passive: true });
+  document.addEventListener('scroll', checkReveal, { passive: true });
+  checkReveal();
+  setTimeout(checkReveal, 300);
+
+})();
+</script>
+
+</body>
+</html>

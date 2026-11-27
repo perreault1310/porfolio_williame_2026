@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>They. — Williame Perreault</title>
+<meta name="description" content="They. — un jeu narratif interactif réalisé dans Processing, entre tamagotchi inquiétant, relation avec une entité numérique et esthétique glitch.">
+<meta property="og:title" content="They. — Williame Perreault">
+<meta name="author" content="Williame Perreault">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,300;0,400;0,700;0,900;1,700;1,900&family=Barlow:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+<link rel="icon" type="image/png" href="/image/icone/favicon.png">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+
+<nav>
+  <a href="/index.html" class="nav-logo">Williame<span>.</span>Perreault</a>
+  <div class="nav-right nav-right--wide">
+    <ul class="nav-links">
+      <li><a href="/index.html" data-i18n="nav.projects">Projets</a></li>
+      <li><a href="/about.html" data-i18n="nav.about">À propos</a></li>
+      <li><a href="/about.html#contact" data-i18n="nav.contact">Contact</a></li>
+    </ul>
+    <button class="lang-btn" id="lang-toggle">EN</button>
+    <button class="theme-btn" id="theme-toggle" aria-label="Basculer le mode sombre">☽</button>
+  </div>
+  <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobile-menu">
+  <ul>
+    <li><a href="/index.html" class="mnl">Projets</a></li>
+    <li><a href="/html/about.html" class="mnl">À propos</a></li>
+    <li><a href="/html/about.html#contact" class="mnl">Contact</a></li>
+  </ul>
+  <div class="mobile-menu-sub">Longueuil, Canada — 2026</div>
+</div>
+
+<section class="proj-hero">
+  <div class="proj-hero-bg">
+    <img src="/image/projet_2/they/image/screen_monster.png" alt="They. — la créature dans son univers" style="width:100%;height:100%;object-fit:cover;display:block">
+  </div>
+  <div class="proj-hero-overlay"></div>
+  <div class="proj-hero-content">
+    <div class="proj-hero-num">02 — JEU INTERACTIF</div>
+    <div class="proj-hero-cat">Jeu vidéo · Narration interactive</div>
+    <h1 class="proj-hero-title">They<span class="dot-dark">.</span></h1>
+    <div class="proj-hero-meta">
+      <div class="proj-meta-item">
+        <div class="proj-meta-label" data-i18n="meta.context">Contexte</div>
+        <div class="proj-meta-val">Projet universitaire — EDM4600</div>
+      </div>
+      <div class="proj-meta-item">
+        <div class="proj-meta-label" data-i18n="meta.role">Rôle</div>
+        <div class="proj-meta-val">Conception, programmation, interface et narration</div>
+      </div>
+      <div class="proj-meta-item">
+        <div class="proj-meta-label" data-i18n="meta.team">Équipe</div>
+        <div class="proj-meta-val">Projet individuel</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="proj-breadcrumb reveal">
+  <a href="index.html" data-i18n="breadcrumb.portfolio">Portfolio</a>
+  <span class="sep">/</span>
+  <span class="current">They.</span>
+</div>
+
+<div class="proj-tags-row reveal">
+  <span class="proj-tag">Processing</span>
+  <span class="proj-tag">Narration interactive</span>
+  <span class="proj-tag">Glitch art</span>
+  <span class="proj-tag">Jeu narratif</span>
+</div>
+
+<div class="proj-intro">
+  <div class="proj-intro-left reveal">
+    <div class="proj-intro-section-label" data-i18n="intro.label">Projet</div>
+    <h2>They<span class="dot-dark">.</span></h2>
+    <div class="meta-block">
+      <div class="proj-meta-row">
+        <span class="pmr-label" data-i18n="meta.context">Contexte</span>
+        <span class="pmr-val">Projet universitaire — EDM4600</span>
+      </div>
+      <div class="proj-meta-row">
+        <span class="pmr-label" data-i18n="meta.team">Équipe</span>
+        <span class="pmr-val">Projet individuel</span>
+      </div>
+    </div>
+  </div>
+  <div class="proj-intro-right reveal rd1">
+    <div class="proj-text-block">
+      <div class="proj-text-label" data-i18n="p.label1">Contexte du projet</div>
+      <p data-i18n="p.text1">They. est un jeu narratif interactif développé dans le cadre du cours EDM4600. Le projet explore la relation qui peut se créer entre une personne et une entité numérique, en reprenant certains codes des jeux de compagnie virtuels tout en installant une atmosphère progressivement inquiétante.</p>
+    </div>
+    <div class="proj-text-block">
+      <div class="proj-text-label" data-i18n="p.label2">Concept &amp; approche</div>
+      <p data-i18n="p.text2">Le joueur prend soin d’une créature au fil de sept journées et de sept nuits. La faim, l’énergie, le bonheur et la colère évoluent selon les interactions. L’univers rose contraste avec les effets de glitch et les réactions parfois inquiétantes de They., ce qui fait basculer progressivement l’expérience d’un jeu de compagnie vers un récit plus troublant.</p>
+    </div>
+    <div class="proj-text-block">
+      <div class="proj-text-label" data-i18n="p.label3">Résultat &amp; apprentissages</div>
+      <p data-i18n="p.text3">J’ai conçu et programmé les interactions, l’interface, les statistiques et les réactions de l’entité, en intégrant également le son et des effets visuels de glitch. Le projet m’a permis d’explorer comment les choix du joueur, les variations d’état et les retours audiovisuels peuvent donner une impression de mémoire et de personnalité à un personnage numérique.</p>
+    </div>
+  </div>
+</div>
+
+<div class="proj-deliverables">
+  <div class="proj-del-block reveal">
+    <h3 class="proj-del-title" data-i18n="tools.title">Outils<br>utilisés</h3>
+    <ul class="proj-del-list">
+      <li>Processing</li>
+      <li>Java / Processing</li>
+      <li>Processing Sound</li>
+    </ul>
+  </div>
+</div>
+
+<div class="proj-img-full reveal">
+  <div class="proj-video">
+    <iframe src="https://www.youtube.com/embed/NaIzHMnTicw?start=2"
+            title="Vidéo — They."
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen loading="lazy"></iframe>
+  </div>
+  <div class="proj-img-caption" data-i18n="video.caption">Démonstration — They.</div>
+</div>
+
+<div class="proj-img-full reveal">
+  <img src="/image/projet_2/they/image/screen_condition.png" alt="Conditions d’utilisation — They.">
+  <div class="proj-img-caption" data-i18n="img.main.caption">Conditions d’utilisation — They.</div>
+</div>
+
+<div class="proj-gallery">
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_2/they/image/screen_menu.png" alt="Écran titre — They.">
+    <div class="proj-img-caption">Écran titre — They.</div>
+  </div>
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_2/they/image/screen_monster.png" alt="They. calme — Chemin neutre">
+    <div class="proj-img-caption">They. calme — Chemin neutre</div>
+  </div>
+  <div class="proj-gallery-full reveal">
+    <img src="/image/projet_2/they/image/screen_monster_mad.png" alt="They. en colère — Chemin mauvais">
+    <div class="proj-img-caption">They. en colère — Chemin mauvais</div>
+  </div>
+</div>
+
+<div class="proj-credits">
+  <div class="proj-credits-left reveal">
+    <h3 data-i18n="credits.title">Crédits</h3>
+  </div>
+  <div class="proj-credits-right reveal rd1">
+    <div class="proj-credit-row">
+      <span class="pcr-role">Conception et programmation</span>
+      <span class="pcr-name">Williame Perreault</span>
+    </div>
+    <div class="proj-credit-row">
+      <span class="pcr-role">Direction artistique et narration</span>
+      <span class="pcr-name">Williame Perreault</span>
+    </div>
+  </div>
+</div>
+
+<a href="index.html" class="proj-next reveal">
+  <div>
+    <div class="proj-next-label" data-i18n="proj.backlabel">Retour aux projets</div>
+    <div class="proj-next-title" data-i18n="proj.backtitle">Tous les <em>Projets</em></div>
+  </div>
+  <div class="proj-next-arrow">→</div>
+</a>
+
+<footer>
+  <span data-i18n="footer.copy">© 2026 Williame Perreault — Tous droits réservés</span>
+  <span data-i18n="footer.loc">Longueuil, Québec</span>
+</footer>
+
+<script>
+(function(){
+
+  /* ── DARK MODE ── */
+  var themeBtn = document.getElementById('theme-toggle');
+  function applyTheme(dark) {
+    document.documentElement.classList.toggle('dark', dark);
+    if (themeBtn) themeBtn.textContent = dark ? '☀' : '☽';
+  }
+  var savedTheme = 'light';
+  try { savedTheme = localStorage.getItem('wp-theme') || 'light'; } catch(e){}
+  applyTheme(savedTheme === 'dark');
+  if (themeBtn) {
+    themeBtn.addEventListener('click', function() {
+      var isDark = document.documentElement.classList.contains('dark');
+      try { localStorage.setItem('wp-theme', isDark ? 'light' : 'dark'); } catch(e){}
+      applyTheme(!isDark);
+    });
+  }
+
+  /* ── TRADUCTION FR / EN ── */
+  var dict = { fr: {}, en: {} };
+
+  dict.fr['nav.projects']         = 'Projets';
+  dict.fr['nav.about']            = 'À propos';
+  dict.fr['nav.contact']          = 'Contact';
+  dict.fr['breadcrumb.portfolio'] = 'Portfolio';
+  dict.fr['meta.context']         = 'Contexte';
+  dict.fr['meta.role']            = 'Rôle';
+  dict.fr['meta.team']            = 'Équipe';
+  dict.fr['intro.label']          = 'Projet';
+  dict.fr['tools.title']          = 'Outils<br>utilisés';
+  dict.fr['credits.title']        = 'Crédits';
+  dict.fr['p.label1']             = 'Contexte du projet';
+  dict.fr['p.text1']              = 'They. est un jeu narratif interactif développé dans le cadre du cours EDM4600. Le projet explore la relation qui peut se créer entre une personne et une entité numérique, en reprenant certains codes des jeux de compagnie virtuels tout en installant une atmosphère progressivement inquiétante.';
+  dict.fr['p.label2']             = 'Concept &amp; approche';
+  dict.fr['p.text2']              = 'Le joueur prend soin d’une créature au fil de sept journées et de sept nuits. La faim, l’énergie, le bonheur et la colère évoluent selon les interactions. L’univers rose contraste avec les effets de glitch et les réactions parfois inquiétantes de They., ce qui fait basculer progressivement l’expérience d’un jeu de compagnie vers un récit plus troublant.';
+  dict.fr['p.label3']             = 'Résultat &amp; apprentissages';
+  dict.fr['p.text3']              = 'J’ai conçu et programmé les interactions, l’interface, les statistiques et les réactions de l’entité, en intégrant également le son et des effets visuels de glitch. Le projet m’a permis d’explorer comment les choix du joueur, les variations d’état et les retours audiovisuels peuvent donner une impression de mémoire et de personnalité à un personnage numérique.';
+  dict.fr['video.caption']        = 'Démonstration — They.';
+  dict.fr['img.main.caption']     = 'Conditions d’utilisation — They.';
+  dict.fr['proj.backlabel']       = 'Retour aux projets';
+  dict.fr['proj.backtitle']       = 'Tous les <em>Projets</em>';
+  dict.fr['footer.copy']          = '© 2026 Williame Perreault — Tous droits réservés';
+  dict.fr['footer.loc']           = 'Longueuil, Québec';
+
+  dict.en['nav.projects']         = 'Projects';
+  dict.en['nav.about']            = 'About';
+  dict.en['nav.contact']          = 'Contact';
+  dict.en['breadcrumb.portfolio'] = 'Portfolio';
+  dict.en['meta.context']         = 'Context';
+  dict.en['meta.role']            = 'Role';
+  dict.en['meta.team']            = 'Team';
+  dict.en['intro.label']          = 'Project';
+  dict.en['tools.title']          = 'Tools<br>used';
+  dict.en['credits.title']        = 'Credits';
+  dict.en['p.label1']             = 'Project context';
+  dict.en['p.text1']              = 'They. is an interactive narrative game developed for the EDM4600 course. It explores the relationship that can form between a person and a digital entity, borrowing elements from virtual companion games while gradually creating an unsettling atmosphere.';
+  dict.en['p.label2']             = 'Concept &amp; approach';
+  dict.en['p.text2']              = 'The player cares for a creature over seven days and seven nights. Hunger, energy, happiness, and anger change in response to interactions. The pink world contrasts with glitch effects and They.’s sometimes unsettling reactions, gradually shifting the experience from a virtual companion game into a more disturbing narrative.';
+  dict.en['p.label3']             = 'Results &amp; learnings';
+  dict.en['p.text3']              = 'I designed and programmed the interactions, interface, statistics, and entity reactions, while integrating sound and visual glitch effects. The project let me explore how player choices, changing states, and audiovisual feedback can give a digital character a sense of memory and personality.';
+  dict.en['video.caption']        = 'Demo — They.';
+  dict.en['img.main.caption']     = 'Terms of use — They.';
+  dict.en['proj.backlabel']       = 'Back to projects';
+  dict.en['proj.backtitle']       = 'All <em>Projects</em>';
+  dict.en['footer.copy']          = '© 2026 Williame Perreault — All rights reserved';
+  dict.en['footer.loc']           = 'Longueuil, Québec';
+
+  var currentLang = 'fr';
+  try { currentLang = localStorage.getItem('wp-lang') || 'fr'; } catch(e){}
+
+  function applyLang(l) {
+    currentLang = l;
+    try { localStorage.setItem('wp-lang', l); } catch(e){}
+    document.documentElement.lang = l;
+    var els = document.querySelectorAll('[data-i18n]');
+    for (var i = 0; i < els.length; i++) {
+      var key = els[i].getAttribute('data-i18n');
+      if (dict[l][key] !== undefined) { els[i].innerHTML = dict[l][key]; }
+    }
+    var btn = document.getElementById('lang-toggle');
+    if (btn) btn.textContent = l === 'fr' ? 'EN' : 'FR';
+  }
+
+  var langBtn = document.getElementById('lang-toggle');
+  if (langBtn) {
+    langBtn.addEventListener('click', function() {
+      applyLang(currentLang === 'fr' ? 'en' : 'fr');
+    });
+  }
+  applyLang(currentLang);
+
+  /* ── CURSEUR ── */
+  var cursor = document.getElementById('cursor');
+  if (cursor && window.matchMedia('(pointer: fine)').matches) {
+    document.addEventListener('mousemove', function(e) {
+      cursor.style.left = e.clientX + 'px';
+      cursor.style.top  = e.clientY + 'px';
+    });
+    document.addEventListener('mouseover', function(e) {
+      cursor.classList.toggle('big', !!e.target.closest('a, button, .proj-next'));
+    });
+  }
+
+  /* ── MENU MOBILE ── */
+  var toggle = document.getElementById('nav-toggle');
+  var mm = document.getElementById('mobile-menu');
+  if (toggle && mm) {
+    toggle.addEventListener('click', function() {
+      toggle.classList.toggle('open');
+      mm.classList.toggle('open');
+      document.body.style.overflow = mm.classList.contains('open') ? 'hidden' : '';
+    });
+    var mnls = document.querySelectorAll('.mnl');
+    for (var i = 0; i < mnls.length; i++) {
+      mnls[i].addEventListener('click', function() {
+        toggle.classList.remove('open');
+        mm.classList.remove('open');
+        document.body.style.overflow = '';
+      });
+    }
+  }
+
+  /* ── SCROLL REVEAL ── */
+  function checkReveal() {
+    var els = document.querySelectorAll('.reveal:not(.visible)');
+    for (var i = 0; i < els.length; i++) {
+      var rect = els[i].getBoundingClientRect();
+      if (rect.top < window.innerHeight - 60) els[i].classList.add('visible');
+    }
+  }
+  window.addEventListener('scroll', checkReveal, { passive: true });
+  document.addEventListener('scroll', checkReveal, { passive: true });
+  checkReveal();
+  setTimeout(checkReveal, 300);
+
+})();
+</script>
+
+</body>
+</html>
